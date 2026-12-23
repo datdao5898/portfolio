@@ -1,0 +1,4 @@
+_goc-netlify-*/
+.netlify/
+.DS_Store
+Thumbs.db
